@@ -1,5 +1,9 @@
 # dsh-superagent
 
+> **Alpha.4 port (community fork).** This fork ports the upstream prototype from DSH `0.2.1-alpha.2` to
+> DSH `0.2.3-alpha.4`. See [PORT-REPORT.md](PORT-REPORT.md) for the compatibility changes, verification
+> results, install notes and current limits. Upstream design and code are MIT, © DeepSeek Harness Team.
+
 > **Research prototype for reference only, not an official DeepSeek product.** This code grew out of our team's day-to-day development work, with much of the engineering done by coding agents. Treat it as research code, not production-ready software. It may still contain bugs, and its coding style and engineering practices may be inconsistent. Review and adapt it before using it in your own environment.
 >
 > We have adapted it for publication, so it is not identical to our internal version or the implementation described in *Exploring Super-agent Design: Towards a More Autonomous Agent System*. Some designs discussed in the article are directions for future development and are not implemented in this prototype.
